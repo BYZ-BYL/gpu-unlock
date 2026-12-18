@@ -1,3 +1,8 @@
+<div align="center">
+  <strong>⚠️ Unofficial fork / shortcut — not the original author. All credit to the original project.</strong><br>
+  <strong>⚠️ 非官方 Fork / 快捷方式，本人非原作者，一切成果归原作者所有。</strong>
+</div>
+
 ![gpu-unlock: full-speed tensor cores for GeForce RTX](assets/banner.svg)
 
 ### Your GeForce runs AI at half speed. This fixes it.
